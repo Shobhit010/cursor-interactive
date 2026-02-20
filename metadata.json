@@ -1,0 +1,5 @@
+{
+  "name": "Cursor-Interactive",
+  "description": "A high-end interaction design showcase where the cursor is a first-class interface element, providing context-aware feedback and semantic guidance through motion and physics.",
+  "requestFramePermissions": []
+}
